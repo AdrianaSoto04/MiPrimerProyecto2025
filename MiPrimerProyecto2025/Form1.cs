@@ -10,11 +10,21 @@ using System.Windows.Forms;
 
 namespace MiPrimerProyecto2025
 {
-    public partial class Form1 : Form
+    public partial class FormUno : Form
     {
-        public Form1()
+        public FormUno()
         {
             InitializeComponent();
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            MessageBox.Show("Hola Mundo");
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            MessageBox.Show("Adios Mundo");
         }
     }
 }
